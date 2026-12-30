@@ -1,0 +1,10 @@
+{
+  "version": "2.4.36",
+  "minRequiredVersion": "2.4.25",
+  "githubReleaseUrl": "https://github.com/mumanagerpro-dotcom/MuManagerPro-App/raw/main/MuManagerPro.apk",
+  "publishedAt": "2026-12-30T22:50:00.000Z",
+  "downloadUrl": "https://github.com/mumanagerpro-dotcom/MuManagerPro-App/raw/main/MuManagerPro.apk",
+  "build": 178,
+  "forceUpdate": false,
+  "changelog": "MU Manager PRO v2.4.36\n• Bloqueo local con huella digital y PIN (puedes elegir cuál usar).\n• Recuperación del PIN cerrando sesión de forma segura.\n• Nuevos campos opcionales al crear cuentas (nombre, código y días VIP).\n• Eliminadas opciones innecesarias y mejorada la claridad en pantallas.\n• Correcciones en edición de ítems, joyas y estadísticas."
+}
